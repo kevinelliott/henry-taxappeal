@@ -1,0 +1,4 @@
+{
+  "buildCommand": "NEXT_PRIVATE_TURBOPACK=0 next build",
+  "framework": "nextjs"
+}
